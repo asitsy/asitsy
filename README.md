@@ -23,8 +23,22 @@ From secure backend APIs to machine learning pipelines to transforming ideas int
 </a>
 
 <img src="https://img.shields.io/badge/Open%20to-Internships-success?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Open%20to-Relocation-orange?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Languages-English%20C1%20%7C%20Polish%20B2-blueviolet?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Open%20to-Relocation-orange?
+style=for-the-badge" />
+
+<img src="https://img.shields.io/badge/Ukrainian-Native-0057B7?style=for-the-badge"/>
+
+&nbsp;&nbsp;
+
+<img src="https://img.shields.io/badge/English-C1-2563EB?style=for-the-badge"/>
+
+&nbsp;&nbsp;
+
+<img src="https://img.shields.io/badge/Polish-B2-DC2626?style=for-the-badge"/>
+
+&nbsp;&nbsp;
+
+<img src="https://img.shields.io/badge/French-A1-9333EA?style=for-the-badge"/>
 
 </div>
 
