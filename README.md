@@ -15,14 +15,13 @@ From secure backend APIs to machine learning pipelines to transforming ideas int
 <br>
 
 <a href="https://github.com/asitsy">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
 </a>
-
-<div align="center">
 
 <a href="https://www.linkedin.com/in/anastasiia-tsyban">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
 </a>
+
 <img src="https://img.shields.io/badge/Open%20to-Internships-success?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Open%20to-Relocation-orange?style=for-the-badge" />
 
