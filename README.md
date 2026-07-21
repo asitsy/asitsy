@@ -18,26 +18,19 @@ From secure backend APIs to machine learning pipelines to transforming ideas int
 <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
 </a>
 
-<a href="https://www.linkedin.com/in/anastasiia-tsyban">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-</a>
+<div align="center">
 
+<a href="https://www.linkedin.com/in/anastasiia-tsyban">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
 <img src="https://img.shields.io/badge/Open%20to-Internships-success?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Open%20to-Relocation-orange?
-style=for-the-badge" />
+<img src="https://img.shields.io/badge/Open%20to-Relocation-orange?style=for-the-badge" />
+
+<br><br>
 
 <img src="https://img.shields.io/badge/Ukrainian-Native-0057B7?style=for-the-badge"/>
-
-&nbsp;&nbsp;
-
 <img src="https://img.shields.io/badge/English-C1-2563EB?style=for-the-badge"/>
-
-&nbsp;&nbsp;
-
 <img src="https://img.shields.io/badge/Polish-B2-DC2626?style=for-the-badge"/>
-
-&nbsp;&nbsp;
-
 <img src="https://img.shields.io/badge/French-A1-9333EA?style=for-the-badge"/>
 
 </div>
